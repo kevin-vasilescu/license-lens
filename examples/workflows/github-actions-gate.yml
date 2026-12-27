@@ -1,0 +1,14 @@
+name: License gate
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  licenses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install git+https://github.com/kevin-vasilescu/license-lens.git
+      - run: licenselens check inventory.csv --policy default --fail-on error
