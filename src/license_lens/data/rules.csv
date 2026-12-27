@@ -1,0 +1,6 @@
+rule,severity,description
+DENIED,error,The package verdict is DENY under the active policy.
+NORMALIZED,info,The normalized license text differs from the text in the inventory.
+OVERRIDDEN,info,A policy override was applied to the package.
+REVIEW,warning,The package verdict is REVIEW under the active policy.
+UNKNOWN_LICENSE,error,"The license is blank, unparseable, or has no recognized id."

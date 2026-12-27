@@ -1,0 +1,28 @@
+id,category,name
+MIT,permissive,MIT License
+Apache-2.0,permissive,Apache License 2.0
+BSD-2-Clause,permissive,BSD 2-Clause License
+BSD-3-Clause,permissive,BSD 3-Clause License
+ISC,permissive,ISC License
+0BSD,permissive,BSD Zero Clause License
+Unlicense,permissive,The Unlicense
+Zlib,permissive,zlib License
+PSF-2.0,permissive,Python Software Foundation License 2.0
+CC0-1.0,permissive,Creative Commons Zero v1.0 Universal
+BSL-1.0,permissive,Boost Software License 1.0
+LGPL-2.1-only,weak-copyleft,GNU Lesser General Public License v2.1 only
+LGPL-2.1-or-later,weak-copyleft,GNU Lesser General Public License v2.1 or later
+LGPL-3.0-only,weak-copyleft,GNU Lesser General Public License v3.0 only
+LGPL-3.0-or-later,weak-copyleft,GNU Lesser General Public License v3.0 or later
+MPL-2.0,weak-copyleft,Mozilla Public License 2.0
+EPL-1.0,weak-copyleft,Eclipse Public License 1.0
+EPL-2.0,weak-copyleft,Eclipse Public License 2.0
+CDDL-1.0,weak-copyleft,Common Development and Distribution License 1.0
+GPL-2.0-only,strong-copyleft,GNU General Public License v2.0 only
+GPL-2.0-or-later,strong-copyleft,GNU General Public License v2.0 or later
+GPL-3.0-only,strong-copyleft,GNU General Public License v3.0 only
+GPL-3.0-or-later,strong-copyleft,GNU General Public License v3.0 or later
+AGPL-3.0-only,network-copyleft,GNU Affero General Public License v3.0 only
+AGPL-3.0-or-later,network-copyleft,GNU Affero General Public License v3.0 or later
+BUSL-1.1,restricted,Business Source License 1.1
+SSPL-1.0,restricted,Server Side Public License v1

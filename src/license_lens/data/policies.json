@@ -1,0 +1,5 @@
+{
+  "default": {"permissive": "ALLOW", "weak-copyleft": "REVIEW", "strong-copyleft": "DENY", "network-copyleft": "DENY", "restricted": "DENY"},
+  "relaxed": {"permissive": "ALLOW", "weak-copyleft": "ALLOW", "strong-copyleft": "REVIEW", "network-copyleft": "DENY", "restricted": "DENY"},
+  "strict": {"permissive": "ALLOW", "weak-copyleft": "DENY", "strong-copyleft": "DENY", "network-copyleft": "DENY", "restricted": "DENY"}
+}
